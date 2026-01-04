@@ -74,12 +74,12 @@ extern int yydebug;
 #if ! defined YYSTYPE && ! defined YYSTYPE_IS_DECLARED
 union YYSTYPE
 {
-#line 13 "src\\parser.y"
+#line 15 "src/parser.y"
 
     int num;
     char* str;
 
-#line 83 "build\\parser.tab.h"
+#line 83 "build/parser.tab.h"
 
 };
 typedef union YYSTYPE YYSTYPE;

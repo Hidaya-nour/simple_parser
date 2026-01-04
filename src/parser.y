@@ -9,6 +9,8 @@ int yylex(void);
 extern FILE *yyin;
 %}
 
+%define parse.error verbose
+
 /* Semantic value type */
 %union {
     int num;
