@@ -77,6 +77,7 @@ expression:
 term:
         term MUL factor
         | term DIV factor
+        | factor
         ;
 
 factor:

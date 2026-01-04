@@ -1,6 +1,6 @@
-#line 1 "build/lex.yy.c"
+#line 1 "build\\lex.yy.c"
 
-#line 3 "build/lex.yy.c"
+#line 3 "build\\lex.yy.c"
 
 #define  YY_INT_ALIGNED short int
 
@@ -478,13 +478,13 @@ int yy_flex_debug = 0;
 #define YY_MORE_ADJ 0
 #define YY_RESTORE_YY_MORE_OFFSET
 char *yytext;
-#line 1 "src/lexer.l"
-#line 2 "src/lexer.l"
+#line 1 "src\\lexer.l"
+#line 2 "src\\lexer.l"
 #include "parser.tab.h"
 #include <stdio.h>
-#line 485 "build/lex.yy.c"
+#line 485 "build\\lex.yy.c"
 /* Regular definitions */
-#line 487 "build/lex.yy.c"
+#line 487 "build\\lex.yy.c"
 
 #define INITIAL 0
 
@@ -701,9 +701,9 @@ YY_DECL
 		}
 
 	{
-#line 12 "src/lexer.l"
+#line 12 "src\\lexer.l"
 
-#line 706 "build/lex.yy.c"
+#line 706 "build\\lex.yy.c"
 
 	while ( /*CONSTCOND*/1 )		/* loops until end-of-file is reached */
 		{
@@ -772,81 +772,81 @@ do_action:	/* This label is used only to access EOF actions. */
 
 case 1:
 YY_RULE_SETUP
-#line 13 "src/lexer.l"
+#line 13 "src\\lexer.l"
 { printf("DEBUG: Token INT\n"); return INT; }
 	YY_BREAK
 case 2:
 YY_RULE_SETUP
-#line 14 "src/lexer.l"
+#line 14 "src\\lexer.l"
 { printf("DEBUG: Token PRINT\n"); return PRINT; }
 	YY_BREAK
 case 3:
 YY_RULE_SETUP
-#line 16 "src/lexer.l"
+#line 16 "src\\lexer.l"
 { printf("DEBUG: Token IDENTIFIER (%s)\n", yytext); yylval.str = strdup(yytext); return IDENTIFIER; }
 	YY_BREAK
 case 4:
 YY_RULE_SETUP
-#line 17 "src/lexer.l"
+#line 17 "src\\lexer.l"
 { printf("DEBUG: Token NUMBER (%s)\n", yytext); yylval.num = atoi(yytext); return NUMBER; }
 	YY_BREAK
 case 5:
 YY_RULE_SETUP
-#line 19 "src/lexer.l"
+#line 19 "src\\lexer.l"
 { printf("DEBUG: Token PLUS\n"); return PLUS; }
 	YY_BREAK
 case 6:
 YY_RULE_SETUP
-#line 20 "src/lexer.l"
+#line 20 "src\\lexer.l"
 { printf("DEBUG: Token MINUS\n"); return MINUS; }
 	YY_BREAK
 case 7:
 YY_RULE_SETUP
-#line 21 "src/lexer.l"
+#line 21 "src\\lexer.l"
 { printf("DEBUG: Token MUL\n"); return MUL; }
 	YY_BREAK
 case 8:
 YY_RULE_SETUP
-#line 22 "src/lexer.l"
+#line 22 "src\\lexer.l"
 { printf("DEBUG: Token DIV\n"); return DIV; }
 	YY_BREAK
 case 9:
 YY_RULE_SETUP
-#line 23 "src/lexer.l"
+#line 23 "src\\lexer.l"
 { printf("DEBUG: Token ASSIGN\n"); return ASSIGN; }
 	YY_BREAK
 case 10:
 YY_RULE_SETUP
-#line 24 "src/lexer.l"
+#line 24 "src\\lexer.l"
 { printf("DEBUG: Token SEMICOLON\n"); return SEMICOLON; }
 	YY_BREAK
 case 11:
 YY_RULE_SETUP
-#line 25 "src/lexer.l"
+#line 25 "src\\lexer.l"
 { printf("DEBUG: Token LPAREN\n"); return LPAREN; }
 	YY_BREAK
 case 12:
 YY_RULE_SETUP
-#line 26 "src/lexer.l"
+#line 26 "src\\lexer.l"
 { printf("DEBUG: Token RPAREN\n"); return RPAREN; }
 	YY_BREAK
 case 13:
 /* rule 13 can match eol */
 YY_RULE_SETUP
-#line 28 "src/lexer.l"
+#line 28 "src\\lexer.l"
 ;       /* Ignore whitespace */
 	YY_BREAK
 case 14:
 YY_RULE_SETUP
-#line 30 "src/lexer.l"
+#line 30 "src\\lexer.l"
 { printf("Invalid character: %s\n", yytext); }
 	YY_BREAK
 case 15:
 YY_RULE_SETUP
-#line 32 "src/lexer.l"
+#line 32 "src\\lexer.l"
 ECHO;
 	YY_BREAK
-#line 849 "build/lex.yy.c"
+#line 849 "build\\lex.yy.c"
 case YY_STATE_EOF(INITIAL):
 	yyterminate();
 
@@ -1863,7 +1863,7 @@ void yyfree (void * ptr )
 
 #define YYTABLES_NAME "yytables"
 
-#line 32 "src/lexer.l"
+#line 32 "src\\lexer.l"
 
 int yywrap() {
     return 1;
